@@ -1,0 +1,22 @@
+{
+  "name": "pi-session-renamer",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "description": "Pi extension that names a session from its first exchange",
+  "keywords": ["pi-package", "pi-extension", "session", "title"],
+  "pi": {
+    "extensions": ["./extensions/index.ts"]
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "^1.6.1",
+    "@earendil-works/pi-coding-agent": "^1.6.1",
+    "@types/bun": "^1.4.5",
+    "typescript": "^7.0.2"
+  }
+}
